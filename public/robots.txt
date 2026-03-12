@@ -1,0 +1,24 @@
+# Warehouse Management System - WareFlow
+# For production deployment, consider restricting admin/dashboard areas
+
+User-agent: *
+# Allow indexing of public pages only
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /.next/
+Disallow: /private/
+
+# Specific search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Crawl delay
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://wareflow.com/sitemap.xml
